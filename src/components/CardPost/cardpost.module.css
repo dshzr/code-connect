@@ -51,12 +51,12 @@
     font-weight: 300;
 }
 
-.content a{
+.details{
     font-size: 20px;
     color: #81fe88;
     font-weight: 300;
     text-decoration: underline;
-
+    cursor: pointer;
 }
 
 .footer{

@@ -16,7 +16,7 @@ export const CardPost = ({ post }) => {
             <section className={styles.content}>
                 <h2>{post.title}</h2>
                 <p>{post.body}</p>
-                <Link href={`/post/${post.slug}`}>Ver detalhes</Link>
+                <span className={styles.details}>Ver detalhes</span>
             </section>
             <footer className={styles.footer}>
                 <Avatar 
