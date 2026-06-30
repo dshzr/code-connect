@@ -1,0 +1,6 @@
+.avatar{
+    display: flex;
+    align-items: center;
+    color: #888;
+    gap: 8px;
+}

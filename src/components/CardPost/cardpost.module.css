@@ -1,0 +1,66 @@
+
+.card{
+    background-color: #171d1f;
+    border-radius: 8px;
+    flex: 1;
+    min-width:350px;
+    display: flex;
+    flex-direction: column;
+
+    overflow: hidden;
+}
+
+
+.header{
+    background-color: #888888;
+    padding: 24px 24px;
+    display: flex;
+}
+
+.header figure{
+    width: 100%;
+    overflow: hidden;
+}
+
+.header figure img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 8px;
+}
+
+.content{
+    padding: 16px 16px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 20px;
+    flex: 1;
+}
+
+.content h2{
+    font-size: 24px;
+    font-weight: 600;
+    color: #999;
+}
+
+.content p{
+    font-size: 16px;
+    color: #999;
+    font-weight: 300;
+}
+
+.content a{
+    font-size: 20px;
+    color: #81fe88;
+    font-weight: 300;
+    text-decoration: underline;
+
+}
+
+.footer{
+    padding: 16px 16px;
+    display: flex;
+    justify-content: flex-end;
+    margin-top: auto;
+}
