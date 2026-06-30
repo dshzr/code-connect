@@ -39,4 +39,6 @@
     background: #20282b;
     border-color: #81fe88;
     color: #81fe88;
+    display: flex;
+    flex-direction: row;
 }

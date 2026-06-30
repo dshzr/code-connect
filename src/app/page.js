@@ -5,9 +5,9 @@ import getPosts from '../services/posts/getPosts';
 import Link from 'next/link';
 
 
-export default async function Home({ searchParams }) {
+export default async function Home({searchParams}) {
   const { posts, prev, next } = await getPosts(searchParams.page || 1);
-
+ 
   return (
     <main className={styles.container}>
       <div className={styles.main}>

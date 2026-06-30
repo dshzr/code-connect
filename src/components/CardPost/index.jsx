@@ -6,7 +6,8 @@ import Link from "next/link"
 
 export const CardPost = ({ post }) => {
     return (
-        <article className={styles.card}>
+        <Link href={`/post/${post.slug}`} className={styles.card}>
+        <article>
             <header className={styles.header}>
                 <figure>
                     <Image width={438} height={133} src={post.cover} alt={`capa do post de ${post.title}`} />  
@@ -15,7 +16,7 @@ export const CardPost = ({ post }) => {
             <section className={styles.content}>
                 <h2>{post.title}</h2>
                 <p>{post.body}</p>
-                <Link href={`/post/${post.id}`}>Ver detalhes</Link>
+                <Link href={`/post/${post.slug}`}>Ver detalhes</Link>
             </section>
             <footer className={styles.footer}>
                 <Avatar 
@@ -24,5 +25,7 @@ export const CardPost = ({ post }) => {
                 />
             </footer>
         </article>
+
+        </Link>
     )
 }
